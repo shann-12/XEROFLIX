@@ -1,2 +1,2 @@
 # XEROFLIX Official Release Checksums (SHA-256)
-26ecf275256519bdd27d4f7124fbe0cf8d1b24776cdf5f37966d21c587792bad  xeroflix-v1.0.0-android.apk
+26ecf275256519bdd27d4f7124fbe0cf8d1b24776cdf5f37966d21c587792bad  XeroFlix.apk
