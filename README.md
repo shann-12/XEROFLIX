@@ -2,7 +2,7 @@
 
 <img src="assets/hero-banner.svg" alt="XEROFLIX Official Streaming App Banner" width="100%" />
 
-<br /><br />
+<br />
 
 <a href="https://github.com/shann-12/XEROFLIX/releases/latest/download/XeroFlix.apk">
   <img src="assets/download-apk-btn.svg" alt="Download XeroFlix.apk" height="68" />
@@ -14,40 +14,58 @@
 
 <br /><br />
 
-> **⚠️ Important Install Tip:** Click the red **DOWNLOAD `XeroFlix.apk`** button above for the real Android installer (`.apk` · `69 MB`).  
-> Do **NOT** use GitHub's `Source code (zip)` or `Code → Download ZIP` — **XEROFLIX is closed-source proprietary software**, and this public repo hosts official binary releases only.
+![Latest Release](https://img.shields.io/badge/Latest_Release-v1.1.0-E50914?style=for-the-badge)
+![Android](https://img.shields.io/badge/Android-7.0%2B_(API_24%2B)-16A34A?style=for-the-badge)
+![Streaming](https://img.shields.io/badge/Streaming-Zero--Stall_HLS_%2B_Data_Saver-0284C7?style=for-the-badge)
+![Distribution](https://img.shields.io/badge/License-Closed--Source_Official-18181B?style=for-the-badge)
+
+<br />
+
+> **⚠️ Important Install Tip:** Click the red **DOWNLOAD `XeroFlix.apk`** button above for the signed Android installer (`.apk` · `69 MB`).  
+> Do **NOT** click GitHub's `Source code (zip)` or `Code → Download ZIP` — **XEROFLIX is closed-source proprietary software**, and this public repository hosts official releases only.
 
 </div>
 
 ---
 
-## Official Downloads
+## Official Downloads (`v1.1.0`)
 
-| Platform | Version | Direct File / Link | Size | Notes |
+| Platform | Release | Direct Download / Launch | Size | Highlights |
 | :--- | :--- | :--- | :--- | :--- |
-| **Android App** | `v1.0.0` | [**`XeroFlix.apk` (Direct Download)**](https://github.com/shann-12/XEROFLIX/releases/latest/download/XeroFlix.apk) | `69 MB` | Official signed `.apk` installer |
-| **Web & Desktop** | `v1.0.0` | [**`https://xeroflix.expo.app`**](https://xeroflix.expo.app) | Instant | Works on Mobile, Tablet & PC |
-| **Release Page** | `v1.0.0` | [**`Releases / v1.0.0`**](https://github.com/shann-12/XEROFLIX/releases/tag/v1.0.0) | — | Release notes & SHA-256 checksum |
+| **Android APK** | `v1.1.0` | [**`XeroFlix.apk` (Direct Download)**](https://github.com/shann-12/XEROFLIX/releases/latest/download/XeroFlix.apk) | `69 MB` | Signed Android installer (`app.xeroflix.stream`) |
+| **Web & Desktop** | `v1.1.0` | [**`https://xeroflix.expo.app`**](https://xeroflix.expo.app) | Instant | Regional New Releases, Saver Mode & Zero-Stall HLS |
+| **All Releases** | `v1.1.0` · `v1.0.0` | [**`GitHub Releases & Changelog`**](https://github.com/shann-12/XEROFLIX/releases) | — | Version history & SHA-256 verification |
 
 ---
 
-## Visual Showcase
+## What's New in `v1.1.0`
+
+| Upgrade | What Improved |
+| :--- | :--- |
+| **Auto Country Releases** | Detects your country automatically via geo headers, timezone, and locale — surfacing freshly released movies in your region with real release dates and an inline country switcher (`PH`, `US`, `KR`, `JP`, `GB`, `SG`, and 12+ more). |
+| **Zero-Stall Streaming** | Chunked streaming HLS pass-through proxy + segment prefetching + expanded forward buffers eliminate mid-video stop-then-play stutters even on high-speed connections. |
+| **Adaptive Data Saver** | Enabled cleanly out of the box to minimize mobile load usage with compact thumbnails, zero unnecessary boot requests, capped bitrates, and a one-tap **Saver / HD** switch. |
+| **New Releases Hub** | Dedicated **New Releases** view across navigation, Home spotlight shelf, search/sort controls, and studio showcases. |
+
+---
+
+## Live Preview Gallery
 
 <div align="center">
 
-<img src="assets/preview-home-desktop.png" alt="XEROFLIX Home & Popular Networks Showcase" width="100%" />
+<img src="assets/preview-home-desktop.png" alt="XEROFLIX v1.1.0 Home & Country New Releases Showcase" width="100%" />
 
 <br />
 
 <table>
   <tr>
     <td align="center" width="50%">
-      <strong>Official Studio &amp; Network Hubs</strong><br /><br />
-      <img src="assets/preview-studios-grid.png" alt="Popular Networks and Studios Banners" width="100%" />
+      <strong>Regional New Releases &amp; Country Switcher</strong><br /><br />
+      <img src="assets/preview-new-releases.png" alt="New Releases by Country Showcase" width="100%" />
     </td>
     <td align="center" width="50%">
-      <strong>Explore Catalog &amp; Studio Filtering</strong><br /><br />
-      <img src="assets/preview-browse-catalog.png" alt="Explore Catalog Search and Filters" width="100%" />
+      <strong>Official Studio &amp; Network Hubs</strong><br /><br />
+      <img src="assets/preview-studios-grid.png" alt="Popular Networks and Studios Banners" width="100%" />
     </td>
   </tr>
   <tr>
@@ -56,7 +74,7 @@
       <img src="assets/preview-short-drama.png" alt="Vertical Short Drama Player" width="100%" />
     </td>
     <td align="center" width="50%">
-      <strong>Native Android Mobile Experience</strong><br /><br />
+      <strong>Responsive Mobile Experience</strong><br /><br />
       <img src="assets/preview-mobile.png" alt="XEROFLIX Mobile Android Layout" width="52%" />
     </td>
   </tr>
@@ -66,30 +84,33 @@
 
 ---
 
-## Core Features
+## Core Feature Matrix
 
-| Feature | Highlights |
+| Feature | Capabilities |
 | :--- | :--- |
-| **Cinema & Series** | Stream released feature films & multi-season shows with full episode navigation and recommendations. |
-| **Popular Networks & Studios** | 10 official showcases (**Netflix**, **HBO**, **Disney+**, **Apple TV+**, **Prime Video**, **A24**, **Marvel Studios**, **Warner Bros.**, **Pixar**, **Studio Ghibli**) with official logos, custom banners, and up to **100 curated titles** each. |
-| **Vertical Short Drama** | Full-screen portrait micro-drama feed with smooth swipe scrolling, viewer comments, episode selector, and instant sound control. |
-| **Offline Video Vault** | Download Short Drama episodes directly to local device storage for offline viewing inside Android & Web. |
-| **Live Television** | 7 broadcast categories (`News`, `Cinema`, `Sports`, `Documentary`, `Music`, `Entertainment`, `Kids`) with smart stall protection and stream recovery. |
-| **Karaoke Stage** | Searchable multi-genre karaoke library built for sing-along playback. |
-| **Android Integrity Shield** | Built-in native signature and tamper protection safeguarding `XeroFlix.apk`. |
+| **Country New Releases** | Real-time regional release detection with exact theatrical/digital release dates and manual country switching persisted locally. |
+| **Cinema & Series** | Stream released feature films and multi-season series with episode navigation, smart catalog search, and recommendations. |
+| **Popular Networks & Studios** | 10 curated showcases (**Netflix**, **HBO**, **Disney+**, **Apple TV+**, **Prime Video**, **A24**, **Marvel Studios**, **Warner Bros.**, **Pixar**, **Studio Ghibli**) with official artwork and up to **100 curated titles** each. |
+| **Vertical Short Drama** | Full-screen portrait micro-drama theater with vertical swipe scrolling, synced audio, live comments, and zero-stall HLS buffering. |
+| **Offline Video Vault** | Save Short Drama episodes directly to local device storage for offline playback inside Android & Web. |
+| **Live Television** | 7 live broadcast categories (`News`, `Cinema`, `Sports`, `Documentary`, `Music`, `Entertainment`, `Kids`) with calm stream stall recovery. |
+| **Karaoke Stage** | Searchable multi-genre karaoke library built for instant sing-along playback. |
+| **Android Integrity Shield** | Native package signature verification and runtime anti-tamper protection built into `XeroFlix.apk`. |
 
 ---
 
 ## Android Installation (`XeroFlix.apk`)
 
-1. Tap [**DOWNLOAD `XeroFlix.apk`**](https://github.com/shann-12/XEROFLIX/releases/latest/download/XeroFlix.apk) to save `XeroFlix.apk` (`69 MB`) directly to your phone.
+1. Tap [**DOWNLOAD `XeroFlix.apk`**](https://github.com/shann-12/XEROFLIX/releases/latest/download/XeroFlix.apk) to save `XeroFlix.apk` (`69 MB`) to your Android device.
 2. *(Optional)* Verify file integrity against [`CHECKSUMS.txt`](CHECKSUMS.txt):
    ```bash
    sha256sum XeroFlix.apk
    # 26ecf275256519bdd27d4f7124fbe0cf8d1b24776cdf5f37966d21c587792bad
    ```
-3. Open `XeroFlix.apk` on your Android device (**Android 7.0 / API 24+**).
-4. Enable **Allow from this source** if prompted, tap **Install**, and enjoy streaming.
+3. Tap `XeroFlix.apk` (**Android 7.0 / API 24+**) and confirm **Allow from this source** if prompted.
+4. Install and launch **XEROFLIX**.
+
+> **Note:** Full changelog history is available in [`CHANGELOG.md`](CHANGELOG.md).
 
 ---
 
