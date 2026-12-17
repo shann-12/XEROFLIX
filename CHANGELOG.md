@@ -1,5 +1,27 @@
 # XEROFLIX Changelog
 
+All notable releases, streaming engine upgrades, and platform improvements for **XEROFLIX** (Web & Android `XeroFlix.apk`).
+
+---
+
+## [v1.1.0] — 2026-12-17
+
+### Regional Country Detection & New Releases
+- **Auto Country Detection**: Automatically detects visitor region via edge geo headers, device timezone, and locale, with one-tap persistence across reloads.
+- **New Releases in Your Country Shelf**: Dedicated Home shelf showcasing newly released films verified in your detected region with exact release dates on cards and detail modals.
+- **Dedicated New Releases View & Country Switcher**: Instant top-nav **New Releases** view and inline country picker supporting **18+ countries** (`PH`, `US`, `KR`, `JP`, `GB`, `SG`, `ID`, `MY`, `TH`, `VN`, `IN`, `CA`, `AU`, `DE`, `FR`, `ES`, `BR`, `MX`).
+
+### Smooth Zero-Stall Playback Engine
+- **Streaming Pass-Through Segment Proxy**: Replaced full-segment memory buffering with chunked live stream pass-through (`Content-Length` + byte `Range` forwarding) so segments start rendering immediately.
+- **Expanded Forward Buffer & Segment Prefetch**: Added `startFragPrefetch`, balanced `14s–28s` forward buffers, and higher buffer-hole tolerance to prevent stop-then-play micro-stalls on fast connections.
+- **Calm ABR Adaptation & Recovery**: Replaced disruptive buffer-flushing quality drops and forced seek jumps with smooth next-segment adaptation and retry logic across Short Drama, Live TV, and Expo player.
+
+### Adaptive Data Saver & Platform Polish
+- **Data Saver Mode (On by Default)**: Caps initial HLS bitrate, prioritizes compact artwork thumbnails, disables unnecessary boot preloads, and supports one-tap toggle between **Saver** and **HD**.
+- **Web & Expo App Improvements**: Non-blocking font loading, regional release date pills in Browse & Details, and unified cross-platform parity.
+
+---
+
 ## [v1.0.0] — 2026-12-15
 
 ### Official Launch (`XeroFlix.apk`)
