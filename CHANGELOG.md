@@ -1,6 +1,23 @@
 # XEROFLIX Changelog
 
-All notable releases, streaming engine upgrades, and platform improvements for **XEROFLIX** (Web & Android `XeroFlix.apk`).
+All notable releases, UI overhauls, streaming engine upgrades, and platform improvements for **XEROFLIX** (Web, iOS & Android `XeroFlix.apk`).
+
+---
+
+## [v2.0.0] — 2026-12-21
+
+### Obsidian Cinema Design & Transparent App Icon
+- **Obsidian Surface System**: Upgraded Web, iOS, and Android surfaces to deep obsidian `#04060A` with Neon Cyan (`#00D4FF`) accents, sharper borders, and mobile-first navigation.
+- **Transparent Tab & Header Icon**: Switched browser tabs, app manifests, and header brand lockups to the clean no-background Neon Blue X icon.
+
+### Holidays Movies & Top Picks
+- **Dedicated Holidays Hub**: Curated seasonal catalog with **Holiday Top Picks** (`01`–`06` ranked spotlight), **Classics**, **Family & Kids**, **Rom-Com & Cozy**, **Animated**, and **TV Specials**.
+- **Holiday Mini Crew**: Toggleable `Decor On` / `Decor Off` cartoon vinyl-style festive crew anchored cleanly inside the alpine cabin hero banner.
+
+### Sports, Music & Classic 2:3 Cinema
+- **Redesigned Music Hub**: Square album covers, real artist portraits, chrome-free playback, and cross-platform audio controls.
+- **Sports Hub & Schedules**: Combined leagues including NBA and ONE Sports with separated date and time schedule rows.
+- **Classic 2:3 Posters & Cross-Platform Parity**: Restored vertical movie/series posters alongside unified Web, iOS, and Android v2 experience.
 
 ---
 

@@ -1,51 +1,50 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" fill="none">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#070709"/>
-      <stop offset="55%" stop-color="#14070B"/>
-      <stop offset="100%" stop-color="#09090D"/>
+      <stop offset="0%" stop-color="#04060A"/>
+      <stop offset="55%" stop-color="#061224"/>
+      <stop offset="100%" stop-color="#04060A"/>
     </linearGradient>
     <radialGradient id="glowLeft" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(210 150) rotate(25) scale(440 250)">
-      <stop offset="0%" stop-color="#E50914" stop-opacity="0.38"/>
-      <stop offset="100%" stop-color="#E50914" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#00D4FF" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#00D4FF" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="glowRight" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1030 80) rotate(140) scale(380 220)">
-      <stop offset="0%" stop-color="#DC2626" stop-opacity="0.24"/>
-      <stop offset="100%" stop-color="#DC2626" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#0284C7" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="ribbonA" x1="120" y1="74" x2="218" y2="230" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#FF2A35"/>
-      <stop offset="100%" stop-color="#99040C"/>
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#0284C7"/>
     </linearGradient>
     <linearGradient id="ribbonB" x1="218" y1="74" x2="120" y2="230" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#DC2626"/>
-      <stop offset="100%" stop-color="#7F030A"/>
+      <stop offset="0%" stop-color="#00D4FF"/>
+      <stop offset="100%" stop-color="#0369A1"/>
     </linearGradient>
     <linearGradient id="accentLine" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#E50914" stop-opacity="0"/>
-      <stop offset="25%" stop-color="#E50914" stop-opacity="1"/>
-      <stop offset="75%" stop-color="#FF3B30" stop-opacity="0.9"/>
-      <stop offset="100%" stop-color="#E50914" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#00D4FF" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#00D4FF" stop-opacity="1"/>
+      <stop offset="75%" stop-color="#38BDF8" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#00D4FF" stop-opacity="0"/>
     </linearGradient>
   </defs>
   <rect width="1200" height="320" rx="22" fill="url(#bg)"/>
-  <rect x="1" y="1" width="1198" height="318" rx="21" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1.5"/>
+  <rect x="1" y="1" width="1198" height="318" rx="21" stroke="#00D4FF" stroke-opacity="0.22" stroke-width="1.5"/>
   <rect width="1200" height="320" rx="22" fill="url(#glowLeft)"/>
   <rect width="1200" height="320" rx="22" fill="url(#glowRight)"/>
-  <rect x="78" y="62" width="182" height="182" rx="34" fill="#0B0B0F" stroke="#E50914" stroke-opacity="0.45" stroke-width="2"/>
-  <polygon points="196,98 223,98 153,210 126,210" fill="url(#ribbonB)" opacity="0.9"/>
-  <polygon points="116,98 144,98 216,210 187,210" fill="url(#ribbonA)"/>
-  <rect x="296" y="74" width="236" height="28" rx="14" fill="#E50914" fill-opacity="0.20" stroke="#E50914" stroke-opacity="0.60"/>
-  <text x="414" y="92" text-anchor="middle" fill="#FCA5A5" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11" font-weight="800" letter-spacing="1.5">OFFICIAL RELEASE · v1.1.0</text>
-  <text x="296" y="158" fill="#FFFFFF" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="68" font-weight="900" letter-spacing="4">XEROFLIX</text>
-  <text x="298" y="194" fill="#D4D4D8" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="18" font-weight="500">Country Releases · Zero-Stall Streaming · Short Drama · Live TV · Offline Vault</text>
-  <rect x="298" y="218" width="126" height="30" rx="8" fill="#18181F" stroke="#FFFFFF" stroke-opacity="0.14"/>
-  <text x="361" y="237" text-anchor="middle" fill="#F4F4F5" font-family="Inter, -apple-system, sans-serif" font-size="12" font-weight="700">XeroFlix.apk</text>
-  <rect x="436" y="218" width="150" height="30" rx="8" fill="#18181F" stroke="#FFFFFF" stroke-opacity="0.14"/>
-  <text x="511" y="237" text-anchor="middle" fill="#F4F4F5" font-family="Inter, -apple-system, sans-serif" font-size="12" font-weight="700">Country Releases</text>
-  <rect x="598" y="218" width="178" height="30" rx="8" fill="#18181F" stroke="#FFFFFF" stroke-opacity="0.14"/>
-  <text x="687" y="237" text-anchor="middle" fill="#38BDF8" font-family="Inter, -apple-system, sans-serif" font-size="12" font-weight="700">Data Saver &amp; Zero-Stall</text>
-  <rect x="788" y="218" width="154" height="30" rx="8" fill="#18181F" stroke="#FFFFFF" stroke-opacity="0.14"/>
-  <text x="865" y="237" text-anchor="middle" fill="#34D399" font-family="Inter, -apple-system, sans-serif" font-size="12" font-weight="700">Signed Android APK</text>
+  <polygon points="196,94 228,94 156,222 124,222" fill="url(#ribbonB)" opacity="0.92"/>
+  <polygon points="116,94 148,94 222,222 188,222" fill="url(#ribbonA)"/>
+  <rect x="296" y="72" width="246" height="28" rx="14" fill="#00D4FF" fill-opacity="0.16" stroke="#00D4FF" stroke-opacity="0.55"/>
+  <text x="419" y="90" text-anchor="middle" fill="#67E8F9" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11" font-weight="800" letter-spacing="1.5">OFFICIAL RELEASE · v2.0.0</text>
+  <text x="296" y="158" fill="#FFFFFF" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="68" font-weight="900" letter-spacing="4">XERO<tspan fill="#00D4FF">FLIX</tspan></text>
+  <text x="298" y="194" fill="#CBD5E1" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="18" font-weight="500">Holidays &amp; Top Picks · Live Sports · Music · Zero-Stall Streaming · Offline Vault</text>
+  <rect x="298" y="218" width="136" height="30" rx="8" fill="#0A0D12" stroke="#00D4FF" stroke-opacity="0.28"/>
+  <text x="366" y="237" text-anchor="middle" fill="#F1F5F9" font-family="Inter, -apple-system, sans-serif" font-size="12" font-weight="700">XeroFlix.apk v2</text>
+  <rect x="446" y="218" width="174" height="30" rx="8" fill="#0A0D12" stroke="#00D4FF" stroke-opacity="0.28"/>
+  <text x="533" y="237" text-anchor="middle" fill="#FBBF24" font-family="Inter, -apple-system, sans-serif" font-size="12" font-weight="700">Holidays &amp; Top Picks</text>
+  <rect x="632" y="218" width="176" height="30" rx="8" fill="#0A0D12" stroke="#00D4FF" stroke-opacity="0.28"/>
+  <text x="720" y="237" text-anchor="middle" fill="#00D4FF" font-family="Inter, -apple-system, sans-serif" font-size="12" font-weight="700">Sports &amp; Music Hubs</text>
+  <rect x="820" y="218" width="164" height="30" rx="8" fill="#0A0D12" stroke="#00D4FF" stroke-opacity="0.28"/>
+  <text x="902" y="237" text-anchor="middle" fill="#34D399" font-family="Inter, -apple-system, sans-serif" font-size="12" font-weight="700">Web · Android · iOS</text>
   <rect x="80" y="316" width="1040" height="4" rx="2" fill="url(#accentLine)"/>
 </svg>
