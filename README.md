@@ -33,7 +33,8 @@
 | Platform | Version | Direct Download / Launch | Details | Highlights |
 | :--- | :--- | :--- | :--- | :--- |
 | **Web & Desktop** | `v2.0.0` | [**`https://xeroflix.expo.app`**](https://xeroflix.expo.app) | Live Now | Obsidian Design, Holidays & Top Picks, Sports, Music & Zero-Stall HLS |
-| **Android APK** | `v1.1.0` / `v2.0.0` | [**`XeroFlix.apk` (Latest Release)**](https://github.com/shann-12/XEROFLIX/releases/latest/download/XeroFlix.apk) | Signed APK | Native Android installer (`app.xeroflix.stream`) |
+| **Android APK** | `v2.0.0` | [**`XeroFlix.apk` (Direct Download)**](https://github.com/shann-12/XEROFLIX/releases/latest/download/XeroFlix.apk) | `73 MB` | Signed Android installer (`app.xeroflix.stream`) |
+| **iPhone & iOS** | `v2.0.0` | [**`Open in Safari → Add to Home Screen`**](https://xeroflix.expo.app) | Instant | Full iOS experience; signed `.ipa` requires Apple Developer cert |
 | **All Releases** | `v2.0.0` · `v1.1.0` · `v1.0.0` | [**`GitHub Releases & Changelog`**](https://github.com/shann-12/XEROFLIX/releases) | — | Version history & SHA-256 verification |
 
 ---
@@ -103,8 +104,12 @@
 
 ## Android Installation (`XeroFlix.apk`)
 
-1. Tap [**DOWNLOAD `XeroFlix.apk`**](https://github.com/shann-12/XEROFLIX/releases/latest/download/XeroFlix.apk) to save the signed installer to your Android device.
-2. *(Optional)* Verify file integrity against [`CHECKSUMS.txt`](CHECKSUMS.txt).
+1. Tap [**DOWNLOAD `XeroFlix.apk`**](https://github.com/shann-12/XEROFLIX/releases/latest/download/XeroFlix.apk) to save `XeroFlix.apk` (`73 MB`) to your Android device.
+2. *(Optional)* Verify file integrity against [`CHECKSUMS.txt`](CHECKSUMS.txt):
+   ```bash
+   sha256sum XeroFlix.apk
+   # 84f8aa844b0da3bac95dac32d56e59e63b13b68f36c3304db2a9d895db762738
+   ```
 3. Tap `XeroFlix.apk` (**Android 7.0 / API 24+**) and confirm **Allow from this source** if prompted.
 4. Install and launch **XEROFLIX**.
 

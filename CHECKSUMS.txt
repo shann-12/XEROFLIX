@@ -1,3 +1,7 @@
 # XEROFLIX Official Release Checksums (SHA-256)
-# Latest Signed Android APK Asset (v1.1.0 & v1.0.0)
-26ecf275256519bdd27d4f7124fbe0cf8d1b24776cdf5f37966d21c587792bad  XeroFlix.apk
+
+# v2.0.0 Signed Android APK (app.xeroflix.stream, versionCode 3)
+84f8aa844b0da3bac95dac32d56e59e63b13b68f36c3304db2a9d895db762738  XeroFlix.apk
+
+# Previous v1.1.0 & v1.0.0 Signed Android APK
+26ecf275256519bdd27d4f7124fbe0cf8d1b24776cdf5f37966d21c587792bad  XeroFlix-v1.1.0.apk

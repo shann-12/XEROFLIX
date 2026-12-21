@@ -9,5 +9,5 @@
   <circle cx="42" cy="36" r="18" fill="#04060A" fill-opacity="0.24"/>
   <path d="M42 26V42M42 42L35.5 35.5M42 42L48.5 35.5M34 46.5H50" stroke="#04101F" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
   <text x="74" y="33" fill="#04101F" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="18" font-weight="900" letter-spacing="0.4">DOWNLOAD XeroFlix.apk</text>
-  <text x="74" y="52" fill="#082F49" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12" font-weight="700">Official Signed Android APK · app.xeroflix.stream</text>
+  <text x="74" y="52" fill="#082F49" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12" font-weight="700">v2.0.0 · 73 MB · Official Signed Android APK</text>
 </svg>
